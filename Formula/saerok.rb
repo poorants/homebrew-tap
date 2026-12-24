@@ -1,25 +1,32 @@
 class Saerok < Formula
   desc "Local knowledge base for coding agents"
   homepage "https://github.com/poorants/saerok"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
+
+  bottle do
+    root_url "https://github.com/poorants/saerok/releases/download/v0.2.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "9724cd6ad746cac903633180acfe0cda8aca82632ce20807a657830d399ebc47"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "d42ed1c43467b7e1d840b2cf9b0ff5b4a6b6c9ae602355c66d699fd804ce07c0"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "cf6f4e31eb9c651e4aea1e51c6a1ef2a24f2b7c24265824cd6277fec08bbb49d"
+  end
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/poorants/saerok/releases/download/v0.1.0/saerok_v0.1.0_darwin_arm64.tar.gz"
-      sha256 "f31f9cc54e78ad5f4eaf05697ebdcc68d111334df59c2f5a8c745ca15f5c2565"
+      url "https://github.com/poorants/saerok/releases/download/v0.2.0/saerok_v0.2.0_darwin_arm64.tar.gz"
+      sha256 "f04f62d18c38b2f81927942d8a871552cb08f22c44620b016b6950828f72d8ce"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/poorants/saerok/releases/download/v0.1.0/saerok_v0.1.0_linux_arm64.tar.gz"
-      sha256 "2ac4553816b430a64496f08e9702b9883e300394300455e418da4ac5cab72d9f"
+      url "https://github.com/poorants/saerok/releases/download/v0.2.0/saerok_v0.2.0_linux_arm64.tar.gz"
+      sha256 "b8ab795149061c464259fd91c4f3b93bab2ddcb6590e8af71a9ecb4d43a58ede"
     end
     on_intel do
-      url "https://github.com/poorants/saerok/releases/download/v0.1.0/saerok_v0.1.0_linux_amd64.tar.gz"
-      sha256 "cab9fc10a9e2709cc8d73e9d773f0635d1ad82b9c452cd0d88b8ba85d4d5f70e"
+      url "https://github.com/poorants/saerok/releases/download/v0.2.0/saerok_v0.2.0_linux_amd64.tar.gz"
+      sha256 "1d59be5f78d77d5dda9094ffd1bf4c57d0e8593e2a18cdfcea8bfe35490a820a"
     end
   end
 
