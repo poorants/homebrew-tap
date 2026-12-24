@@ -1,32 +1,32 @@
 class Saerok < Formula
   desc "Local knowledge base for coding agents"
   homepage "https://github.com/poorants/saerok"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/poorants/saerok/releases/download/v0.4.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "b6d40721cdb5d05b00c33fbb090678d00144013f8068bff5ccf379cbd9022efa"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "e4a81eaa9541e2e8db4c4046480447bd2ed8036b353e4d702f2d4e8126de5f3e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "e55ea14462e7463751193ca61f6d1ac1a12563795825a329f58fb5965872bb7b"
+    root_url "https://github.com/poorants/saerok/releases/download/v0.5.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "d248946c770a7079bec61fcbed36c22907655df30e10c4c5a435849a09974bc7"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "7d7d962b5c92ac83a8d74577c85246460994d43e40c6d9fc953307fcad1f187d"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "f24ea4e59d852c31420a50050a39967c9f4ca2c05b1074e677c0214a30de80e0"
   end
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/poorants/saerok/releases/download/v0.4.0/saerok_v0.4.0_darwin_arm64.tar.gz"
-      sha256 "139e223725a0c2d747efde57468b9c4e71dc5272542b13eb65e685ae26b38e96"
+      url "https://github.com/poorants/saerok/releases/download/v0.5.0/saerok_v0.5.0_darwin_arm64.tar.gz"
+      sha256 "0e4e74c457376971a5d59752621a94a2f92e9d5dad34c76ff59b3f8fa16c8b0e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/poorants/saerok/releases/download/v0.4.0/saerok_v0.4.0_linux_arm64.tar.gz"
-      sha256 "8839cd1546d906a730c97f0073c775ba4d2b421674ac743ae1d95e17d814d037"
+      url "https://github.com/poorants/saerok/releases/download/v0.5.0/saerok_v0.5.0_linux_arm64.tar.gz"
+      sha256 "15e50e688d05815b2fcd431922e176bb3916e5f5e53790845cdc1f16552eb333"
     end
     on_intel do
-      url "https://github.com/poorants/saerok/releases/download/v0.4.0/saerok_v0.4.0_linux_amd64.tar.gz"
-      sha256 "1c6e3dce0341502186950a5f3618d046a1bd6630ad8b87e177a73f15cb4f7b79"
+      url "https://github.com/poorants/saerok/releases/download/v0.5.0/saerok_v0.5.0_linux_amd64.tar.gz"
+      sha256 "62f87fb0cbda55191b4e531557b12fef9563037f095850ee3ebdd8cec25c4815"
     end
   end
 
